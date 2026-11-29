@@ -1,7 +1,7 @@
 :root {
   color-scheme: dark;
   --background: #0b0e13;
-  --site-width: 42rem;
+  --site-width: 36rem;
   --text: #e8edf4;
   --muted: #a7b4c3;
   --line: #2b3541;
@@ -70,7 +70,7 @@ a:focus-visible {
   display: block;
   color: var(--text);
   font-family: var(--serif);
-  font-size: clamp(2rem, 5.5vw, 3rem);
+  font-size: clamp(2rem, 5.5vw, 2.625rem);
   line-height: 1.12;
   letter-spacing: -0.045em;
   text-decoration: none;
@@ -215,3 +215,4 @@ footer a { color: var(--muted); }
   .paper { grid-template-columns: 1fr; gap: 0.75rem; }
   .paper-meta { flex-direction: row; align-items: center; padding: 0; }
 }
+

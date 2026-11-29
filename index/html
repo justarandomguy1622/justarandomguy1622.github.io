@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mathematical notes and papers from Just A Random Guy.">
+  <meta name="theme-color" content="#0b0e13">
+  <title>Home · Just A Random Guy</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./graph.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="site">
+    <header>
+      <div class="masthead">
+        <div class="identity">
+          <a class="profile-link" href="https://x.com/JustARandomtut">@JustARandomtut on X</a>
+          <a class="site-name" href="./index.html">Just A Random Guy</a>
+        </div>
+        <canvas class="graph" width="260" height="146" aria-hidden="true"></canvas>
+      </div>
+      <nav class="navigation" aria-label="Main navigation">
+        <a href="./index.html" aria-current="page">Home</a>
+        <a href="./mathematics.html">Mathematics</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <div class="page-intro">
+        <h1>Mathematical notes</h1>
+        <p>Proofs and counterexamples in combinatorics and related areas.</p>
+      </div>
+
+      <section aria-labelledby="recent-work">
+        <h2 id="recent-work">Recent work</h2>
+        <article class="paper">
+          <div class="paper-copy">
+            <h3><a href="https://github.com/justarandomguy1622/Mathematics/blob/main/recent_conjectures_.pdf">Proofs and Counterexamples for Recent Conjectures in Combinatorics and Related Areas</a></h3>
+            <p>Arguments on grid congruences, longest increasing subsequences, barycentric coordinates, and inversion graphs.</p>
+          </div>
+          <div class="paper-meta">
+            <time datetime="2026-11-29">Nov 29, 2026</time>
+            <span class="file-kind">PDF</span>
+          </div>
+        </article>
+        <a class="index-link" href="./mathematics.html">Browse the Mathematics index</a>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
